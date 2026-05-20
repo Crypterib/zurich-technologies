@@ -1,0 +1,6 @@
+{
+  "name": "Zurich Technologies",
+  "description": "Enterprise-grade web portal and digital solutions showcase for Zurich Technologies, featuring an interactive live architecture planner, ROI cost-estimator, client RFP system, and dynamic project diagnostic dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
